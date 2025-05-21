@@ -1,0 +1,165 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 960px;
+    margin: auto;
+    overflow: auto; /* Clear floats */
+    padding: 0 20px;
+}
+
+/* Header Styling */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Navigation Styling */
+nav {
+    background: #444;
+    color: #fff;
+    padding: 0.5rem 0;
+    text-align: center; /* Center the ul inside nav */
+}
+
+nav ul {
+    padding: 0;
+    list-style: none;
+    margin: 0; /* Remove default margin */
+}
+
+nav ul li {
+    display: inline; /* Horizontal layout */
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem;
+}
+
+nav ul li a:hover {
+    background: #555;
+    border-radius: 5px;
+}
+
+/* Main Content Area Styling */
+main {
+    padding: 1.5rem;
+    background: #fff;
+    margin-top: 20px; /* Add some space between nav and main */
+    border-radius: 5px; /* Optional: adds rounded corners */
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 20px;
+    color: #333;
+    border-top: 1px solid #ccc;
+    font-size: 0.9em;
+}
+
+/* Styling for topic pages' back link */
+a {
+    color: #337ab7; /* Standard link color */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Specific styling for back to home links if needed */
+body > a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: #f4f4f4;
+    border-radius: 5px;
+}
+
+body > a:hover {
+    background: #e0e0e0;
+    text-decoration: none;
+}
+
+h1 { /* Default styling for main headings in topic pages */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Feedback Styling for Questions */
+.correct-answer {
+    background-color: lightgreen !important; /* Use !important to ensure override if needed */
+    color: darkgreen;
+    border-color: darkgreen !important; /* Ensure border also reflects correctness */
+}
+
+.incorrect-answer {
+    background-color: #ffdddd !important;
+    color: darkred;
+    border-color: darkred !important; /* Ensure border also reflects incorrectness */
+}
+
+.selected-answer {
+    font-weight: bold;
+    /* Add a border or outline to clearly show selection, distinct from correctness indication */
+    outline: 2px solid #007bff; /* Example: blue outline for selected */
+}
+
+/* Styling for the feedback message area itself */
+#content-area div[id^="feedback_"] { /* Targets all feedback divs within content-area */
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+/* Topic Navigation Status Styling */
+#topic-navigation li.topic-completed a {
+    color: #28a745; /* Green */
+    font-weight: bold;
+}
+
+#topic-navigation li.topic-has-mistakes a {
+    color: #fd7e14; /* Orange */
+}
+
+#topic-navigation li.topic-started a {
+    font-style: italic;
+    color: #17a2b8; /* Info Blue / Cyan */
+}
+
+/* Default styling for nav links is white, ensure these override for contrast on dark nav */
+#topic-navigation li.topic-completed a,
+#topic-navigation li.topic-has-mistakes a,
+#topic-navigation li.topic-started a {
+    /* Keep padding and other properties from default nav ul li a if needed */
+    /* text-decoration: none; */ /* Already set for nav ul li a */
+}
+
+/* Ensure hover effects still work and are noticeable */
+#topic-navigation li.topic-completed a:hover,
+#topic-navigation li.topic-has-mistakes a:hover,
+#topic-navigation li.topic-started a:hover {
+    background: #555; /* Keep existing hover from nav ul li a:hover */
+    /* Adjust text color on hover if needed for contrast with new status colors */
+    /* color: #fff; */ /* Example: ensure text is white on hover */
+}

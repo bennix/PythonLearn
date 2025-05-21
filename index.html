@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Learning App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Python Learning App</h1>
+    </header>
+    <nav>
+        <ul id="topic-navigation">
+            <li id="nav-lists"><a href="#" onclick="displayTopic('Lists'); return false;">Lists</a></li>
+            <li id="nav-list-comprehensions"><a href="#" onclick="displayTopic('List Comprehensions'); return false;">List Comprehensions</a></li>
+            <li id="nav-tuples"><a href="#" onclick="displayTopic('Tuples'); return false;">Tuples</a></li>
+            <li id="nav-dictionaries"><a href="#" onclick="displayTopic('Dictionaries'); return false;">Dictionaries</a></li>
+            <li id="nav-strings"><a href="#" onclick="displayTopic('Strings'); return false;">Strings</a></li>
+            <li id="nav-regular-expressions"><a href="#" onclick="displayTopic('Regular Expressions'); return false;">Regular Expressions</a></li>
+            <li id="nav-functions"><a href="#" onclick="displayTopic('Functions'); return false;">Functions</a></li>
+            <li id="nav-function-return-values"><a href="#" onclick="displayTopic('Function Return Values'); return false;">Function Return Values</a></li>
+            <li id="nav-function-arguments"><a href="#" onclick="displayTopic('Function Arguments'); return false;">Function Arguments</a></li>
+            <li id="nav-file-handling"><a href="#" onclick="displayTopic('File Handling'); return false;">File Handling</a></li>
+            <li id="nav-exception-handling"><a href="#" onclick="displayTopic('Exception Handling'); return false;">Exception Handling</a></li>
+            <li id="nav-assertions"><a href="#" onclick="displayTopic('Assertions'); return false;">Assertions</a></li>
+            <li id="nav-divider" style="border-top: 1px solid #666; margin: 5px 0;"></li> <!-- Visual divider -->
+            <li><a href="#" onclick="displayMistakes(); return false;">Review Mistakes</a></li>
+        </ul>
+    </nav>
+    <main id="content-area">
+        <h2>Welcome to the Python Learning App!</h2>
+        <!-- Content and questions will be displayed here -->
+    </main>
+    <div id="review-mistakes-area" style="display: none; padding: 1.5rem; background: #fff; margin-top: 20px; border-radius: 5px;">
+        <h2>Review Mistakes</h2>
+        <ul id="mistakes-list">
+            <!-- Incorrectly answered questions will be listed here by script.js -->
+        </ul>
+    </div>
+    <footer>
+        <p>&copy; 2024 Python Learning App</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
